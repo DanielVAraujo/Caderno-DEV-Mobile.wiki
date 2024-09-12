@@ -23,7 +23,7 @@ fun main() {
   println("Sua Idade É:")
   println(idade)
 }
-Execute o Código:
 ```
+Execute o Código:
 Clique no botão "Run" no canto superior direito para executar o código.
 Você verá a saída e poderá interagir com o programa no console à direita.
