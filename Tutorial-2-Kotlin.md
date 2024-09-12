@@ -24,6 +24,5 @@ fun main() {
   println(idade)
 }
 ```
-Execute o Código:
-Clique no botão "Run" no canto superior direito para executar o código.
+Execute o código e clique no botão "Run" no canto superior direito para executar o código.
 Você verá a saída e poderá interagir com o programa no console à direita.
